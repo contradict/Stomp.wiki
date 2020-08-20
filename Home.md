@@ -28,16 +28,16 @@
   * Turret: Throw Pressure
 * D1: SSR
   * Hull: n/a
-  * Turret: Throw Vent
+  * Turret: Throw Vent (6 amps, huge inductor)
 * D1: SSR
   * Hull: n/a
   * Turret: Retract Pressure
 * D1: SSR
   * Hull: n/a
-  * Turret: Retract Vent
+  * Turret: Retract Vent (6 amps, huge inductor)
 * D1: SSR
   * Hull: n/a
-  * Turret: Propane Ignitor
+  * Turret: Propane Ignitor (3 amps)
 * D1: SSR
   * Hull: n/a
   * Turret: Propane Valve
