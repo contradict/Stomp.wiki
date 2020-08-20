@@ -1,0 +1,50 @@
+# Stomp Wiki
+
+## Beaglebone AI Super Cape IO
+* UART: RS-485
+  * Hull: Leg Control
+  * Turret: Leddar
+* UART: TTL
+  * Hull: Sbus
+  * Turret: Sbus
+* UART: TTL
+  * Hull: RFD900x
+  * Turret: Xbee
+* UART: TTL
+  * Hull: n/a
+  * Turret: n/a
+* SPI: IMU
+* SPI: ADC
+  * Hull: Tank Pressure, Rail Pressure
+  * Turret: Tank Pressure, Throw Pressure, Retract Pressure
+* SPI?: CAN
+  * Hull: Battery Manager
+  * Turret: Battery Manager
+* D1: SSR
+  * Hull: Enable Valve
+  * Turret: Enable Valve
+* D1: SSR
+  * Hull: n/a
+  * Turret: Throw Pressure
+* D1: SSR
+  * Hull: n/a
+  * Turret: Throw Vent
+* D1: SSR
+  * Hull: n/a
+  * Turret: Retract Pressure
+* D1: SSR
+  * Hull: n/a
+  * Turret: Retract Vent
+* D1: SSR
+  * Hull: n/a
+  * Turret: Propane Ignitor
+* D1: SSR
+  * Hull: n/a
+  * Turret: Propane Valve
+* D1: SSR
+  * Hull: n/a
+  * Turret: Aux 1
+* D1: SSR
+  * Hull: n/a
+  * Turret: Aux 2
+
