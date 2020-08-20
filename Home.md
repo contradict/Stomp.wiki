@@ -9,10 +9,10 @@
   * Turret: Sbus
 * UART: TTL
   * Hull: RFD900x
-  * Turret: Xbee
+  * Turret: Xbee (This requires an additional DIO for CTS?)
 * UART: TTL
   * Hull: n/a
-  * Turret: n/a
+  * Turret: Slew Roboteq
 * SPI: IMU
 * SPI: ADC
   * Hull: Tank Pressure, Rail Pressure
