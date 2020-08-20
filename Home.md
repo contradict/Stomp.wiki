@@ -13,8 +13,8 @@
 * UART: TTL
   * Hull: n/a
   * Turret: Slew Roboteq
-* SPI: IMU
-* SPI: ADC
+* SPI: IMU (or I2C?)
+* SPI: ADC (or I2C?)
   * Hull: Tank Pressure, Rail Pressure
   * Turret: Tank Pressure, Throw Pressure, Retract Pressure
 * SPI?: CAN
