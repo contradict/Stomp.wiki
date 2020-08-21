@@ -1,6 +1,10 @@
 # Stomp Wiki
 
-## Beaglebone AI Super Cape IO
+## Beaglebone Super Cape
+### Onboard Radio
+* We wish we could get this one: https://www.frsky-rc.com/product/archer-rs/
+* This is the one that seems actually available: https://www.frsky-rc.com/product/archer-m/
+### Beaglebone AI Super Cape IO
 * UART5: RS-485
   * Hull: Leg Control
   * Turret: Leddar
