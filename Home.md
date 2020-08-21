@@ -22,31 +22,31 @@
 * SPI3_2: CAN
   * Hull: Battery Manager
   * Turret: Battery Manager
-* D1: SSR
+* D0: SSR
   * Hull: Enable Valve
   * Turret: Enable Valve
 * D1: SSR
   * Hull: n/a
   * Turret: Throw Pressure
-* D1: SSR
+* D2: SSR
   * Hull: n/a
   * Turret: Throw Vent (6 amps, huge inductor)
-* D1: SSR
+* D3: SSR
   * Hull: n/a
   * Turret: Retract Pressure
-* D1: SSR
+* D4: SSR
   * Hull: n/a
   * Turret: Retract Vent (6 amps, huge inductor)
-* D1: SSR
+* D5: SSR
   * Hull: n/a
   * Turret: Propane Ignitor (3 amps)
-* D1: SSR
+* D6: SSR
   * Hull: n/a
   * Turret: Propane Valve
-* D1: SSR
+* D7: SSR
   * Hull: n/a
   * Turret: Aux 1
-* D1: SSR
+* D8: SSR
   * Hull: n/a
   * Turret: Aux 2
 
