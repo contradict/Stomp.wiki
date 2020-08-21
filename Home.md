@@ -13,7 +13,9 @@
 * UART8: TTL
   * Hull: n/a
   * Turret: Slew Roboteq
-* SPI3_0/I2C4: IMU
+* SPI3_0/I2C4: TTL
+  * Hull: IMU
+  * Turret: IMU
 * SPI3_1: ADC
   * Hull: Tank Pressure, Rail Pressure
   * Turret: Tank Pressure, Throw Pressure, Retract Pressure
