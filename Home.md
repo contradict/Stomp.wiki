@@ -1,20 +1,20 @@
 # Stomp Wiki
 
 ## Beaglebone AI Super Cape IO
-* UART: RS-485
+* UART5: RS-485
   * Hull: Leg Control
   * Turret: Leddar
-* UART: TTL
+* UART10: TTL
   * Hull: Sbus
   * Turret: Sbus
-* UART: TTL
+* UART3: TTL
   * Hull: RFD900x
   * Turret: Xbee (This requires an additional DIO for CTS?)
-* UART: TTL
+* UART8: TTL
   * Hull: n/a
   * Turret: Slew Roboteq
-* SPI: IMU (or I2C?)
-* SPI: ADC (or I2C?)
+* SPI3_0/I2C4: IMU
+* SPI3_1: ADC
   * Hull: Tank Pressure, Rail Pressure
   * Turret: Tank Pressure, Throw Pressure, Retract Pressure
 * SPI?: CAN
