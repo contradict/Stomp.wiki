@@ -4,13 +4,13 @@
 * UART5: RS-485
   * Hull: Leg Control
   * Turret: Leddar
-* UART10: TTL
-  * Hull: Sbus
-  * Turret: Sbus
+* UART8: TTL
+  * Hull: Control Radio (Sbus)
+  * Turret: Control Radio (Sbus)
 * UART3: TTL
   * Hull: RFD900x
   * Turret: Xbee (This requires an additional DIO for CTS?)
-* UART8: TTL
+* UART0: TTL
   * Hull: n/a
   * Turret: Slew Roboteq
 * SPI3_0/I2C4: TTL
