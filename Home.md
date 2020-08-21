@@ -17,7 +17,7 @@
 * SPI3_1: ADC
   * Hull: Tank Pressure, Rail Pressure
   * Turret: Tank Pressure, Throw Pressure, Retract Pressure
-* SPI?: CAN
+* SPI3_2: CAN
   * Hull: Battery Manager
   * Turret: Battery Manager
 * D1: SSR
