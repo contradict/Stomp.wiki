@@ -2,9 +2,17 @@
 
 ## Beaglebone Super Cape
 ### Onboard Radio
+* We will use this one as it seems actually available: https://www.frsky-rc.com/product/archer-m/
 * We wish we could get this one: https://www.frsky-rc.com/product/archer-rs/
-* This is the one that seems actually available: https://www.frsky-rc.com/product/archer-m/
-### Beaglebone AI Super Cape IO
+
+### Test Points
+I propose that we install these anywhere we think we might need to test: https://www.digikey.com/products/en?keywords=36-5006-ND
+Here are the points:
+* Two test points on the Beaglebone GND, and another test point on the SSR ground.
+* CANH and CANL?
+* RS485 A and B?
+
+### IO Needs
 * UART5: RS-485
   * Hull: Leg Control
   * Turret: Leddar
