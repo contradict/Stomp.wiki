@@ -7,6 +7,7 @@
 
 ### Test Points
 I propose that we install these anywhere we think we might need to test: https://www.digikey.com/products/en?keywords=36-5006-ND
+
 Here are the points:
 * Two test points on the Beaglebone GND, and another test point on the SSR ground.
 * CANH and CANL?
